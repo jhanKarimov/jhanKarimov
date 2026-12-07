@@ -1,6 +1,6 @@
 # Hi, I'm Jhan
 
-SDET / QA automation engineer based in New York. I like building tools — test automation, small web apps, data pipelines — and I run a live community site in Azerbaijani on the side.
+Dev, SDET / QA automation engineer based in New York. I like building tools — test automation, small web apps, data pipelines — and I run a live community site in Azerbaijani on the side.
 
 ## What I work with
 - **Test automation:** Java, Selenium, TestNG, JUnit, Cucumber, REST Assured, Postman, Playwright (learning, see below)
